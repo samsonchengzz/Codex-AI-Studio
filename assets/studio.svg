@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 356" width="1280" height="356" role="img" aria-labelledby="heading desc">
+<title id="heading">Codex AI Studio</title><desc id="desc">A single project brief branches into three roles, the lead, engineer and independent tester.</desc>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#415667"/></pattern>
+  <linearGradient id="shade"><stop stop-color="#0e1b2d"/><stop offset="1" stop-color="#122c38"/></linearGradient>
+</defs>
+<rect width="1280" height="356" rx="20" fill="url(#shade)"/>
+<rect x="624" y="16" width="638" height="324" fill="url(#grid)" opacity=".72"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+<g transform="translate(62 61)" stroke="#54efc3" stroke-width="4.5" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M15 1 1 15l14 14M30 1l14 14-14 14M26 5l-7 20"/></g>
+<text x="127" y="83" fill="#65ebc8" font-family="monospace" font-size="17" letter-spacing="3">PROJECT LAUNCHER</text>
+<text x="58" y="178" font-size="70" letter-spacing="-3" font-weight="700" fill="#f7f5ea">Codex AI Studio</text>
+<text x="62" y="226" font-size="25" fill="#ccdadf">One idea. A brief. Your own project team.</text>
+<text x="64" y="292" font-family="monospace" font-size="17" fill="#8baabb" letter-spacing="1">04 PLANNING AGENTS   /   14 ROLE TEMPLATES</text>
+<g fill="none" stroke="#59d6b7" stroke-width="2.7"><path d="M821 178H994M894 178V98q0-18 18-18h82M894 178v80q0 18 18 18h82"/></g>
+<circle cx="894" cy="178" r="7" fill="#5eeac8" stroke="#152d39" stroke-width="3"/>
+<rect x="681" y="138" width="155" height="80" rx="15" fill="#62e4bf"/>
+<g fill="#102636" stroke="#3e6270" stroke-width="1.5"><rect x="979" y="47" width="235" height="66" rx="12"/><rect x="979" y="145" width="235" height="66" rx="12"/><rect x="979" y="243" width="235" height="66" rx="12"/></g>
+<g font-weight="600" font-size="21" fill="#f6f5e9">
+<text x="759" y="186" text-anchor="middle" fill="#0d2632">Brief</text><text x="1056" y="87">Project lead</text><text x="1056" y="185">Engineer</text><text x="1056" y="283">QA tester</text>
+</g>
+<g stroke="#62e4bf" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1015 93V67l22 6-22 8M1016 170l-9 8 9 8m13-16 9 8-9 8M1026 167l-7 22M1009 276l9 9 18-20"/>
+</g></g></svg>

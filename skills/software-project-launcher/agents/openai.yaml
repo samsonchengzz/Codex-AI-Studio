@@ -1,0 +1,4 @@
+interface:
+  display_name: "Software Project Launcher"
+  short_description: "Plan the first release, choose roles and hand off a project"
+  default_prompt: "Use $software-project-launcher to clarify my idea one question at a time and propose the first milestone and team."
