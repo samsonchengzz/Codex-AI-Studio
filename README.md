@@ -2,11 +2,13 @@
 
 # Codex-AI-Studio
 
-By [@samsonchengzz](https://github.com/samsonchengzz) · v0.1.0-beta.1 · [MIT](LICENSE)
+By [@samsonchengzz](https://github.com/samsonchengzz) · [v0.1.0-beta.1](https://github.com/samsonchengzz/Codex-AI-Studio/releases/tag/v0.1.0-beta.1) · [MIT](LICENSE)
+
+[![macOS and Ubuntu tests](https://github.com/samsonchengzz/Codex-AI-Studio/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/samsonchengzz/Codex-AI-Studio/actions/workflows/test.yml)
 
 **Turn a product idea into a project brief, a testable milestone and a team in Codex.**
 
-[Watch the 60-second demo](assets/studio-demo-en.mp4) · [Install](INSTALL.md) · [Walkthrough](examples/first-project.md#english-walkthrough) · [14 roles](docs/roles.md) · [中文介绍](README.md#中文介绍)
+[Download the beta](https://github.com/samsonchengzz/Codex-AI-Studio/releases/download/v0.1.0-beta.1/Codex-AI-Studio-0.1.0-beta.1.zip) · [Watch the 60-second demo](assets/studio-demo-en.mp4) · [Install](INSTALL.md) · [Walkthrough](examples/first-project.md#english-walkthrough) · [14 roles](docs/roles.md) · [中文介绍](README.md#中文介绍)
 
 > **You** — I want a personal expense tracker that works offline.  
 > **Lead** — What should you see as soon as you add an expense?  
@@ -16,7 +18,7 @@ That answer sets the first milestone. Add 12.50 and 7.80, reload the page, and v
 
 ## Run the example offline
 
-From the extracted repository, run the following command with Python 3.9+ on macOS. Pick a new or empty folder outside the checkout.
+From the extracted repository, run the following command with Python 3.9+ on macOS or Linux. Pick a new or empty folder outside the checkout.
 
 ```sh
 python3 examples/ledger.py "$HOME/StudioDemo" --lang en
@@ -54,7 +56,7 @@ Four planning agents help with discovery, product scope, architecture and team s
 - **Local Python** previews and writes files, checks the supplied inventory and generates handoff prompts. The installer works offline and leaves existing files intact.
 - **Codex** handles conversations and coordination. Dedicated chats require an explicit request and a host with project and chat management tools. The [manual setup](INSTALL.md#manual-handoff) works without those tools.
 - **Languages** include English and Chinese project records and handoff prompts. The example defaults to English. Use `--lang en` with the underlying launcher for English output. Some internal agent instructions and role templates remain in Chinese.
-- **Platforms** target macOS with POSIX file operations. Linux validation is pending. Native Windows support is outside this beta.
+- **Platforms** use POSIX file operations. The [automated suite](https://github.com/samsonchengzz/Codex-AI-Studio/actions/workflows/test.yml) runs on macOS and Ubuntu with Python 3.12. Desktop integration has separate requirements. Native Windows support is outside this beta.
 
 Keep generated briefs, machine paths, chat identifiers and credentials out of public commits. [Optional integrations](skills/software-project-launcher/references/frameworks.md) are installed separately.
 
@@ -119,7 +121,7 @@ python3 examples/ledger.py "$HOME/StudioDemoZH" --lang zh
 
 ### 当前支持范围
 
-- **0.1.0-beta.1** 面向 macOS 和 Python 3.9+。脚本使用 POSIX 目录操作。Linux 尚待实机验证，未提供原生 Windows 支持。
+- **0.1.0-beta.1** 需要 Python 3.9+ 和 POSIX 目录操作。GitHub Actions 已在 macOS 和 Ubuntu 上通过 Python 3.12 自动测试，桌面建聊需单独验证。暂不支持原生 Windows。
 - **本地脚本**负责预览、安装、生成文件、核对清单和准备岗位提示词。交互访谈需要用户自己的 Codex 环境。
 - **专用聊天**需要用户明确委托以及宿主提供桌面管理工具。缺少工具时，使用[手动提示词](INSTALL.md#中文安装)接续。安装检查不会将生成文件计为聊天已就绪。
 - **本地资料**可能包含需求、路径和聊天标识。请把产品目录与公开源码分开，分享前检查文件。[可选框架](skills/software-project-launcher/references/frameworks.md)均未捆绑。

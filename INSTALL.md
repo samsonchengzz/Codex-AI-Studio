@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Example project](examples/first-project.md#english-walkthrough) · [中文安装](#中文安装)
 
-Use Python 3.9+ on macOS. The installer and the example use the Python standard library and POSIX file operations. You can run them offline. For conversations and dedicated chats, use your own Codex account and desktop tools.
+Use Python 3.9+ on macOS or Linux. The automated suite runs on macOS and Ubuntu with Python 3.12. The installer and the example use the Python standard library and POSIX file operations. You can run them offline. For conversations and dedicated chats, use your own Codex account and desktop tools.
 
 ## Let Codex guide you
 
